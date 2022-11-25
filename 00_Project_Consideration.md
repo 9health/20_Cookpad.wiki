@@ -22,6 +22,10 @@ Do Cookpad gửi email thường xuyên hơn là Cooky.
 - Mục đích
 - Tham khảo
 
-# 4. Độ mở
+# 4. Thời gian
 
-# 5. Các câu hỏi khác
+# 5. Tính vẹn toàn dữ liệu
+
+# 6. Độ mở
+
+# 7. Các câu hỏi khác
