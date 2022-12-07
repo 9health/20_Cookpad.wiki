@@ -24,7 +24,9 @@ Do Cookpad gửi email thường xuyên hơn là Cooky.
 
 # 4. Thời gian
 
-# 5. Tính vẹn toàn dữ liệu
+# 5. Rủi ro
+
+## Tính vẹn toàn dữ liệu
 
 # 6. Độ mở
 
